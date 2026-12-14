@@ -21,7 +21,13 @@ I like turning complex data into clear interfaces: dashboards, pivot tables, per
 | UI | Tailwind CSS · Material UI · Bootstrap |
 | Charts | D3.js · ApexCharts · Syncfusion |
 | Testing | Vitest · Testing Library |
-| Tools | VS Code · Bitbucket · Postman · Insomnia · Docker · SonarQube |
+| Tools | VS Code · Postman · Insomnia · Docker · SonarQube |
+| Team & design | Figma · Jira · Bitbucket |
+
+#### 🤖 AI-assisted development
+
+- Work with AI coding agents (**Claude Code**, **OpenAI Codex**) to explore codebases, trace root causes and draft tests
+- Review and test every change they suggest, and only ship code I can explain line by line
 
 #### 🤝 How I work
 
